@@ -1,3 +1,0 @@
-[11:57:54] [Test worker/WARN]: Ignoring malformed jobWeights entry 'malformed-entry': expected 'job_id=weight'
-[11:57:54] [Test worker/WARN]: Ignoring invalid negative/non-finite weight in 'negative=-1.0'
-[11:57:54] [Test worker/WARN]: Ignoring invalid negative/non-finite weight in 'nan=NaN'

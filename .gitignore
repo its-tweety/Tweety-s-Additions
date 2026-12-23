@@ -1,7 +1,31 @@
+# Gradle & Build
 .gradle/
 build/
-run/
 out/
+
+# Minecraft / NeoForge runtime
+run/
+run-data/
+logs/
+*.log
+hs_err_pid*.log
+replay_pid*.log
+
+# Local third-party mod JAR overrides (e.g. local MineColonies jar)
+libs/*.jar
+
+# IDEs
 .idea/
 *.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+.factorypath
+bin/
+
+# OS
 .DS_Store
+Thumbs.db
