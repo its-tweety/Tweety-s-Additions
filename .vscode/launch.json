@@ -1,0 +1,27 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "request": "launch",
+      "name": "Server",
+      "presentation": {
+        "group": "Mod Development - Tweetys-Additions",
+        "order": 0
+      },
+      "projectName": "Tweetys-Additions",
+      "mainClass": "net.neoforged.devlaunch.Main",
+      "args": [
+        "@/Users/tommaso/Downloads/MineColonies-Moving-Company/build/moddev/serverRunProgramArgs.txt"
+      ],
+      "vmArgs": [
+        "@/Users/tommaso/Downloads/MineColonies-Moving-Company/build/moddev/serverRunVmArgs.txt",
+        "-Dfml.modFolders\u003dtweetys_additions%%/Users/tommaso/Downloads/MineColonies-Moving-Company/bin/main"
+      ],
+      "cwd": "${workspaceFolder}/run",
+      "env": {},
+      "console": "internalConsole",
+      "shortenCommandLine": "none"
+    }
+  ]
+}
